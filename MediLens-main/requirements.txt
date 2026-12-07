@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+tensorflow
+transformers==4.40.0
+streamlit
+matplotlib
+shap
+Pillow
+torch
+tf-keras
